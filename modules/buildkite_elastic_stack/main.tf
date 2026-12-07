@@ -48,9 +48,13 @@ resource "aws_cloudformation_stack" "stack" {
     BuildkiteAgentTokenParameterStorePath   = aws_ssm_parameter.agent_token.name
     BuildkiteAgentTokenParameterStoreKMSKey = var.kms_key
     BuildkiteAgentTimestampLines            = strcontains(var.stack_template_url, "v7.") ? null : "true"
+    BuildkitePurgeBuildsOnDiskFull          = var.buildkite_purge_builds_on_disk_full
     BuildkiteQueue                          = var.buildkite_queue
+    BuildkiteTerminateInstanceOnDiskFull    = var.buildkite_terminate_instance_on_disk_full
+    DockerBuilderPruneEnabled               = var.docker_builder_prune_enabled
     ECRAccessPolicy                         = "poweruser"
     EnableDockerUserNamespaceRemap          = "false"
+    EnablePreExitDiskCleanup                = var.enable_pre_exit_disk_cleanup
     IMDSv2Tokens                            = "required"
     InstanceTypes                           = var.instance_type
     InstanceRoleName                        = var.instance_role_name

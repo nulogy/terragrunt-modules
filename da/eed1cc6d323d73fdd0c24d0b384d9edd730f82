@@ -1,0 +1,24 @@
+CHANGELOG.md
+  s_58f42907fc6663::t_ac731d0973e5d6 12-14
+modules/buildkite_elastic_stack/main.tf
+  s_58f42907fc6663::t_ac731d0973e5d6 51,53-54,57
+modules/buildkite_elastic_stack/variables.tf
+  s_58f42907fc6663::t_ac731d0973e5d6 32-37,42-58
+  s_58f42907fc6663::t_0e53276ee1206f 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "daeed1cc6d323d73fdd0c24d0b384d9edd730f82",
+  "prompts": {},
+  "sessions": {
+    "s_58f42907fc6663": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e717977b-6838-42d1-8985-30c72ec8008d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "James Herdman <james.herdman@gmail.com>"
+    }
+  }
+}

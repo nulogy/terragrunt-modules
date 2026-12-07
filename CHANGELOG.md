@@ -15,6 +15,12 @@ to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 ### Fixed
 ### Security
 
+## [27.2.0] - 2026-12-07
+
+### Added
+
+* Expose the Elastic CI Stack disk-space parameters in `buildkite_elastic_stack`: `buildkite_terminate_instance_on_disk_full`, `buildkite_purge_builds_on_disk_full`, `enable_pre_exit_disk_cleanup` and `docker_builder_prune_enabled`. They require stack template v6.71.8 or later. Each defaults to `null`, which leaves the parameter out of the stack, so existing consumers (including those on older templates that don't declare these parameters) are unaffected until they opt in.
+
 ## [27.1.1] - 2026-10-14
 
 ### Fixed

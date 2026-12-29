@@ -13,6 +13,9 @@ to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 ### Deprecated
 ### Removed
 ### Fixed
+
+* `cloudfront` module: stop the S3 buckets from removing the log expiry and website settings that are managed by separate resources. Previously, applying the module could remove them, and the next apply would add them back.
+
 ### Security
 
 ## [27.2.0] - 2026-12-07

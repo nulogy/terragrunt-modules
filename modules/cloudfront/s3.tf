@@ -2,6 +2,11 @@ resource "aws_s3_bucket" "logs" {
   bucket_prefix            = "${var.environment_name}-cf-logs-"
   force_destroy            = "true"
   tags                     = var.tags
+
+  # Managed by aws_s3_bucket_lifecycle_configuration.logs. Without this, an apply can remove it from the bucket.
+  lifecycle {
+    ignore_changes = [lifecycle_rule]
+  }
 }
 
 resource "aws_s3_bucket_lifecycle_configuration" "logs" {
@@ -60,6 +65,11 @@ resource "aws_s3_bucket" "default" {
   bucket_prefix = "${var.environment_name}-cf-"
   force_destroy = "true"
   tags          = var.tags
+
+  # Managed by aws_s3_bucket_website_configuration.default. Without this, an apply can remove it from the bucket.
+  lifecycle {
+    ignore_changes = [website]
+  }
 }
 
 resource "aws_s3_bucket_ownership_controls" "default" {

@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_d25f59c58bd25c::t_c5a95dbe1c1bf6 16-18
+modules/cloudfront/s3.tf
+  s_d25f59c58bd25c::t_bb1c41e74c205b 5-9,68-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ae2e4ebfcfab62f0681e88f29a67cf3c2be3599",
+  "prompts": {},
+  "sessions": {
+    "s_d25f59c58bd25c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "60a326ff-aa1b-491e-b11c-6b83a70dbde6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Seema Hejazi <seemah@nulogy.com>"
+    }
+  }
+}
